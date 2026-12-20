@@ -11,7 +11,7 @@ Built with HTML, CSS & JavaScript. Deployed on Surge.
 
 ## 🧰 Free Tools
 
-Free calculators we built and maintain for everyday payroll and tax questions:
+Free tools and calculators we built and maintain:
 
 - [Professional Tax Calculator India 2026](https://nan-in-professional-tax-calculator.surge.sh/) — state-wise professional tax slabs and monthly/annual PT deduction for Maharashtra, Karnataka, West Bengal and more.
 - [UAE Gratuity Calculator 2026](https://nan-ae-gratuity-calculator.surge.sh/) — estimate end-of-service gratuity under Article 51 of UAE Federal Decree-Law No. 33 of 2021.
@@ -19,3 +19,6 @@ Free calculators we built and maintain for everyday payroll and tax questions:
 - [Philippines Final Pay Calculator 2026](https://nan-ph-final-pay.surge.sh/) — estimate last pay on resignation or separation, including prorated 13th-month pay and unused leave conversion.
 - [Singapore Foreign Worker Levy Calculator 2026](https://nan-sg-foreign-worker-levy-calculator.surge.sh/) — monthly levy rates for S Pass and Work Permit holders by sector and tier.
 - [Singapore Baby Bonus Calculator 2026](https://nan-sg-baby-bonus-calculator.surge.sh/) — Baby Bonus cash gift and Child Development Account (CDA) amounts by birth order.
+- [AI Chat Widget Demo](https://nan-chat-widget-demo.surge.sh/) — live demo of NAN Marketing Agency's website chat assistant with quick-reply chips.
+- [NAN Virtual Office — 107 AI Bots Working 24/7](https://nan-virtual-office.surge.sh/) — meet NAN Marketing Agency's AI team of 100+ bots.
+- [Zakat Calculator 2026 — Cash, Gold & Savings](https://nan-zakat-calculator.surge.sh/) — work out your 2.5% zakat on cash, gold, silver and investments against the nisab threshold, free and no signup.
