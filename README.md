@@ -22,3 +22,6 @@ Free tools and calculators we built and maintain:
 - [AI Chat Widget Demo](https://nan-chat-widget-demo.surge.sh/) — live demo of NAN Marketing Agency's website chat assistant with quick-reply chips.
 - [NAN Virtual Office — 107 AI Bots Working 24/7](https://nan-virtual-office.surge.sh/) — meet NAN Marketing Agency's AI team of 100+ bots.
 - [Zakat Calculator 2026 — Cash, Gold & Savings](https://nan-zakat-calculator.surge.sh/) — work out your 2.5% zakat on cash, gold, silver and investments against the nisab threshold, free and no signup.
+- [USAJOBS Guide — NAN Jobs Portal](https://nan-usajobsguide.surge.sh/) — how to search and apply for US federal jobs on USAJOBS, with application tips.
+- [US Military Jobs — NAN Jobs Portal](https://nan-usamilitaryjobs.surge.sh/) — US military and defense civilian job openings and how to apply.
+- [NAN Crypto News — New Coin Listings & Market Updates](https://nan-cryptonews.surge.sh/) — new coin listings and crypto market updates.
