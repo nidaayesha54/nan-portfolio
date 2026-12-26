@@ -25,3 +25,6 @@ Free tools and calculators we built and maintain:
 - [USAJOBS Guide — NAN Jobs Portal](https://nan-usajobsguide.surge.sh/) — how to search and apply for US federal jobs on USAJOBS, with application tips.
 - [US Military Jobs — NAN Jobs Portal](https://nan-usamilitaryjobs.surge.sh/) — US military and defense civilian job openings and how to apply.
 - [NAN Crypto News — New Coin Listings & Market Updates](https://nan-cryptonews.surge.sh/) — new coin listings and crypto market updates.
+- [MLPlayground — Interactive Machine Learning Visualizers](https://mlplayground.surge.sh/) — free interactive visualizers to learn how machine-learning models work, right in the browser.
+- [AI Animation Maker — Free Storyboard Planner & Prompt Tools](https://nan-aianimation.surge.sh/) — plan animated scenes with a free storyboard planner and prompt tools.
+- [AIAvatarVideo — Free AI Avatar Video Tools & Script Writer](https://nan-aiavatar.surge.sh/) — free AI avatar video tools and a script writer for talking-head videos.
