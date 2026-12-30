@@ -28,3 +28,6 @@ Free tools and calculators we built and maintain:
 - [MLPlayground — Interactive Machine Learning Visualizers](https://mlplayground.surge.sh/) — free interactive visualizers to learn how machine-learning models work, right in the browser.
 - [AI Animation Maker — Free Storyboard Planner & Prompt Tools](https://nan-aianimation.surge.sh/) — plan animated scenes with a free storyboard planner and prompt tools.
 - [AIAvatarVideo — Free AI Avatar Video Tools & Script Writer](https://nan-aiavatar.surge.sh/) — free AI avatar video tools and a script writer for talking-head videos.
+- [AI Video Prompts — 120+ Free Copy-Paste Prompts](https://nan-aivideoprompts.surge.sh/) — copy-paste prompts for AI video generators, organised by scene, style and camera move.
+- [AI Voice Acting — Free Character Voice Generator](https://nan-aivoiceacting.surge.sh/) — free character voice tools, scripts and guides for AI voice acting.
+- [Free AI Voice Generator Tools & Comparisons](https://nan-aivoicegen.surge.sh/) — compare free AI voice generators and text-to-speech tools for voiceovers.
